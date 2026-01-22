@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
+import { Analytics } from "@vercel/analytics/next"
 import './App.css'
 
 // Floating orb component with physics-based animation
@@ -396,6 +397,8 @@ function App() {
       >
         v∞.0.0
       </motion.div>
+
+      <Analytics />
     </div>
   )
 }
