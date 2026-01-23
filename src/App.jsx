@@ -202,7 +202,7 @@ const LoadingScreen = ({ onComplete }) => (
       animate={{ opacity: 1 }}
       className="loading-text"
     >
-      Initializing awesomeness...
+      Inicializando impresionante...
     </motion.p>
   </motion.div>
 )
@@ -220,7 +220,7 @@ function App() {
     return () => window.removeEventListener('mousemove', handleMouseMove)
   }, [])
 
-  const helloWorld = "Hello World"
+  const helloWorld = "Hola Mundo"
 
   const orbs = [
     { delay: 0, duration: 8, size: 300, color: 'radial-gradient(circle, rgba(139,92,246,0.3) 0%, transparent 70%)', left: 10, top: 20 },
@@ -300,7 +300,7 @@ function App() {
 
           {/* Typewriter subtitle */}
           <TypewriterText
-            text="The most over-engineered greeting in the multiverse"
+            text="El saludo más sobre-ingenierizado del multiverso"
             delay={1.5}
           />
 
@@ -311,7 +311,7 @@ function App() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 3 }}
           >
-            {['React', 'Framer Motion', 'Pure CSS', 'Overkill'].map((badge, i) => (
+            {['React', 'Framer Motion', 'CSS Puro', 'Exagerado'].map((badge, i) => (
               <motion.span
                 key={badge}
                 className="badge"
@@ -334,9 +334,9 @@ function App() {
               boxShadow: "0 0 40px rgba(139,92,246,0.5)",
             }}
             whileTap={{ scale: 0.95 }}
-            onClick={() => alert('You clicked the button. What did you expect? More engineering?')}
+            onClick={() => alert('¡Hiciste clic en el botón! ¿Qué esperabas? ¿Más ingeniería?')}
           >
-            <span className="button-text">Experience More</span>
+            <span className="button-text">Experimenta Más</span>
             <span className="button-shine" />
           </motion.button>
         </motion.main>
